@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+  <style>
+    .mono { font-family: 'Courier New', Consolas, monospace; font-size: 16px; }
+    .p { fill: #ff2bd6; font-weight: 700; }
+    .c { fill: #eaffff; }
+    .o { fill: #00f0ff; }
+    .ok { fill: #39ff14; }
+    .warn { fill: #ffe600; }
+    .err { fill: #ff3864; }
+    .dim { fill: #7a6a9e; }
+
+    .l { opacity: 0; animation: show .05s forwards; }
+    @keyframes show { to { opacity: 1; } }
+
+    .cursor { animation: blink 1s infinite steps(1); }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .bar { animation: fill 2.2s 4.6s ease-out forwards; }
+    @keyframes fill { from { width: 0; } to { width: 82px; } }
+  </style>
+
+  <defs>
+    <filter id="glow" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="798" height="378" rx="12" fill="#07020f" stroke="#00f0ff" stroke-opacity=".55" stroke-width="2"/>
+  <rect x="1" y="1" width="798" height="36" rx="12" fill="#14062a"/>
+  <rect x="1" y="25" width="798" height="12" fill="#14062a"/>
+  <circle cx="24" cy="19" r="6" fill="#ff3864"/>
+  <circle cx="44" cy="19" r="6" fill="#ffe600"/>
+  <circle cx="64" cy="19" r="6" fill="#39ff14"/>
+  <text x="400" y="24" text-anchor="middle" class="mono dim" font-size="13">root@cyberdeck: ~/brain</text>
+
+  <g class="mono" filter="url(#glow)">
+    <text x="22" y="70"  class="l" style="animation-delay:0s"><tspan class="p">root@cyberdeck</tspan><tspan class="c">:~$ whoami</tspan></text>
+    <text x="22" y="94"  class="l o" style="animation-delay:.9s">&gt; a curious human teaching machines to think</text>
+
+    <text x="22" y="130" class="l" style="animation-delay:2s"><tspan class="p">root@cyberdeck</tspan><tspan class="c">:~$ python3 status.py</tspan></text>
+    <text x="22" y="154" class="l" style="animation-delay:3s"><tspan class="ok">[✓]</tspan><tspan class="c"> python.core ................ </tspan><tspan class="ok">LOADED</tspan></text>
+    <text x="22" y="178" class="l" style="animation-delay:3.7s"><tspan class="ok">[✓]</tspan><tspan class="c"> numpy + pandas ............. </tspan><tspan class="ok">LOADED</tspan></text>
+    <text x="22" y="202" class="l" style="animation-delay:4.4s"><tspan class="warn">[~]</tspan><tspan class="c"> neural_nets.train() ........ </tspan><tspan class="warn">IN PROGRESS</tspan></text>
+    <rect class="l" style="animation-delay:4.4s" x="470" y="190" width="122" height="14" fill="none" stroke="#ffe600" stroke-opacity=".7"/>
+    <rect class="bar" x="471" y="191" width="0" height="12" fill="#ffe600" fill-opacity=".75"/>
+    <text x="22" y="226" class="l" style="animation-delay:5.6s"><tspan class="err">[!]</tspan><tspan class="c"> sleep.exe .................. </tspan><tspan class="err">NOT FOUND</tspan></text>
+
+    <text x="22" y="262" class="l" style="animation-delay:6.8s"><tspan class="p">root@cyberdeck</tspan><tspan class="c">:~$ cat mission.txt</tspan></text>
+    <text x="22" y="286" class="l o" style="animation-delay:7.7s">&gt; learn fast. build weird things. ship anyway.</text>
+    <text x="22" y="310" class="l o" style="animation-delay:8.4s">&gt; one day: an AI that fixes my bugs before i write them.</text>
+
+    <text x="22" y="346" class="l" style="animation-delay:9.5s"><tspan class="p">root@cyberdeck</tspan><tspan class="c">:~$ </tspan><tspan class="ok cursor">█</tspan></text>
+  </g>
+</svg>
