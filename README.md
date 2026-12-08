@@ -65,16 +65,16 @@ print(me.mission())  # >>> turn curiosity into code, one commit at a time.
 ## `> ./scan_system --stats`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Aoun-Emad314&show_icons=true&hide_border=true&bg_color=07020f&title_color=ff2bd6&icon_color=00f0ff&text_color=eaffff&ring_color=39ff14&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aoun-Emad314&layout=compact&hide_border=true&bg_color=07020f&title_color=ff2bd6&text_color=eaffff&langs_count=6" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aoun-Emad314&theme=radical" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aoun-Emad314&theme=radical" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aoun-Emad314&theme=radical" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Aoun-Emad314&hide_border=true&background=07020f&ring=FF2BD6&fire=00F0FF&currStreakNum=39FF14&sideNums=EAFFFF&currStreakLabel=FF2BD6&sideLabels=00F0FF&dates=7A6A9E&stroke=2B1050" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aoun-Emad314&bg_color=07020f&color=00f0ff&line=ff2bd6&point=39ff14&area=true&area_color=ff2bd6&hide_border=true&title_color=ff2bd6&custom_title=%3E%20neural%20activity%20log" />
 </p>
 
 ---
